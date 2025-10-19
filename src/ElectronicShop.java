@@ -25,4 +25,23 @@ public class ElectronicShop {
         }
         return min;
     }
+
+    public int getMostExpensive(){
+        int max = -1;
+        for (int price: keyboards ){
+            if (price > max){
+                max = price;
+            }
+        }
+
+        for  (int price: usb ){
+            if (price > max){
+                max = price;
+            }
+        }
+
+        return max;
+    }
+
+
 }

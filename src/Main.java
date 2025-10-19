@@ -9,4 +9,5 @@ void main() {
     ElectronicShop shop = new ElectronicShop(keyboards, usb);
 
     System.out.println("The cheapest keyboard: " + shop.getCheapestKeyboard());
+    System.out.println("Most expensive item: " + shop.getMostExpensive());
 }

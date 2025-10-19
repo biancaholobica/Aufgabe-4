@@ -10,4 +10,6 @@ void main() {
 
     System.out.println("The cheapest keyboard: " + shop.getCheapestKeyboard());
     System.out.println("Most expensive item: " + shop.getMostExpensive());
+    System.out.println("Most expensive usb within Marcus's budget: " + shop.getBudgetItem(budget));
+    System.out.println("Maximum sum that can be spent: " + shop.getMaxSum(budget));
 }

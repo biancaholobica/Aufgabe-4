@@ -43,5 +43,27 @@ public class ElectronicShop {
         return max;
     }
 
+    public int getBudgetItem(int budget){
+        int max = -1;
+        for (int price: usb){
+            if (price <= budget && price > max){
+                max = price;
+            }
+        }
+        return max;
+    }
+
+    public int getMaxSum(int budget){
+        int max = -1;
+        for (int kprice: keyboards){
+            for (int uprice: usb){
+                int total = kprice + uprice;
+                if (total <= budget && total > max){
+                    max = total;
+                }
+            }
+        }
+        return max;
+    }
 
 }
